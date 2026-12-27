@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Beelzebub2/lumen"><img src="assets/profile/now-building.svg" width="100%" alt="Now building: lumen - Mirror an Android phone&#x27;s screen to a browser on the same network over WebRTC"></a>
+  <a href="https://github.com/Beelzebub2/starlit"><img src="assets/profile/now-building.svg" width="100%" alt="Now building: starlit - Starlit - cross-platform streaming and media app for Android, Windows, Linux, and TV"></a>
 </p>
 
 <p align="center">
